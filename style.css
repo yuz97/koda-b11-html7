@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  font-weight: 300;
+}
+
+.grid-container {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(5, 1fr);
+  height: fit-content;
+  background-color: rgb(43, 105, 212);
+  padding: 20px;
+}
+
+.grid-container > div {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  width: 300px;
+  height: 200px;
+  text-align: center;
+  line-height: 175px;
+  color: black;
+}
+
+div.on-off {
+  color: white;
+  background-color: red;
+}
