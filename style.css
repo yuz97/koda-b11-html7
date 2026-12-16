@@ -2,29 +2,61 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: medium;
   font-weight: 300;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(80, 77, 77);
+}
+
+.screen {
+  width: 560px;
+  height: 100px;
+  background-color: #ffd6dc;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border: unset;
+  border-bottom: 1px solid gray;
+  position: relative;
+}
+p.content {
+  position: absolute;
+  right: 20px;
+  bottom: -50px;
+  font-size: 50px;
+  font-weight: 800;
 }
 
 .grid-container {
   display: grid;
   gap: 10px;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(5, 100px);
   height: fit-content;
-  background-color: rgb(43, 105, 212);
-  padding: 20px;
+  background-color: #ffd6dc;
+  padding: 10px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
 }
 
 .grid-container > div {
-  text-align: center;
   background-color: rgba(255, 255, 255, 0.8);
-  padding: 20px;
-  width: 300px;
-  height: 200px;
+  margin: 10px;
+  line-height: 90px;
+
+  padding: 10px;
+  border-radius: 50%;
   text-align: center;
-  line-height: 175px;
-  color: black;
+  height: 80px;
+  overflow: hidden;
 }
 
-div.on-off {
-  color: white;
-  background-color: red;
+div.blue-button {
+  background-color: #82d7eb;
+}
+
+div.orange-button {
+  background-color: #fb7c53;
+}
+
+div.yellow-button {
+  background-color: #fc9f42;
 }
