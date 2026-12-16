@@ -49,6 +49,14 @@ p.content {
   overflow: hidden;
 }
 
+div.button-oval {
+  width: 60px;
+  height: 40px;
+  border-radius: 38%;
+  overflow: hidden;
+  line-height: 40px;
+}
+
 div.blue-button {
   background-color: #82d7eb;
 }
