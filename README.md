@@ -16,7 +16,7 @@ Dari kedua teknik tersebut memiliki kelebihan dan kekurangan tersendiri.sehingga
 
 ## Gambar Kalkulator
 
-![kalkulator](my-kalkulator.jpg)
+![kalkulator](cal.gif)
 
 ## Ilustrasi
 
