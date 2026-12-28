@@ -1,7 +1,5 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: medium;
-  font-weight: 300;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -18,12 +16,14 @@ body {
   border-bottom: 1px solid gray;
   position: relative;
 }
-p.content {
+
+input.content {
   position: absolute;
   right: 20px;
-  bottom: -50px;
+  bottom: 20px;
   font-size: 50px;
   font-weight: 800;
+  width: 510px;
 }
 
 .grid-container {
@@ -37,34 +37,43 @@ p.content {
   border-bottom-right-radius: 15px;
 }
 
-.grid-container > div {
+.grid-container > button {
   background-color: rgba(255, 255, 255, 0.8);
   margin: 10px;
   line-height: 90px;
-
   padding: 10px;
   border-radius: 50%;
   text-align: center;
   height: 80px;
   overflow: hidden;
+  border: unset;
+  font-size: xx-large;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-div.button-oval {
+button.button-oval {
   width: 60px;
-  height: 40px;
+  height: 60px;
   border-radius: 38%;
   overflow: hidden;
   line-height: 40px;
+  border: unset;
 }
 
-div.blue-button {
+button.blue-button {
   background-color: #82d7eb;
+  border: unset;
 }
 
-div.orange-button {
+button.orange-button {
   background-color: #fb7c53;
+  border: unset;
 }
 
-div.yellow-button {
+button.yellow-button {
   background-color: #fc9f42;
+  border: unset;
 }
