@@ -1,5 +1,4 @@
 const display = document.getElementById("content");
-const eq = document.getElementById("equal");
 const button = document.querySelectorAll("button");
 
 button.forEach((item) => {
