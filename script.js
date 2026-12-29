@@ -1,24 +1,25 @@
-const display = document.getElementById("content");
-const button = document.querySelectorAll("button");
+const display = $("#content");
+const button = $("button");
+let res;
 
-button.forEach((item) => {
-  item.addEventListener("click", () => {
-    if (item.textContent === "=") {
-      display.value = eval(display.value);
-    } else if (item.id == "backspace") {
-      display.value = display.value.slice(0, -1) || "0";
+for (let i = 0; i < button.length; i++) {
+  const item = button[i];
+  $(item).on("click", function () {
+    if ($(this).text() === "=") {
+      res = eval($(display).val());
+      display.val(res);
+    } else if ($(this).attr("id") === "backspace") {
+      res = $(display).val().slice(0, -1) || "0";
+      $(display).val(res);
+    } else if ($(display).val() === "0") {
+      res = $(this).text();
+      $(display).val(res);
     } else {
-      if (display.value === "0") {
-        display.value = item.textContent;
-      } else {
-        display.value += item.textContent;
-      }
-      if (item.textContent === "AC" || item.textContent === "CE") {
-        display.value = "0";
-      }
+      res = $(display).val() + $(this).text();
+      $(display).val(res);
+    }
+    if ($(this).text() === "AC" || $(this).text() === "CE") {
+      $(display).val("0");
     }
   });
-});
-
-// Note
-// jika menggunakan input ganti textContent jadi value
+}
